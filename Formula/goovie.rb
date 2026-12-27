@@ -1,28 +1,28 @@
 class Goovie < Formula
   desc "Pure Go terminal streaming suite for Movies, TV Shows, Anime, and K-Drama"
   homepage "https://github.com/G00VIE/Goovie"
-  version "1.1.2"
+  version "1.1.3"
   license "MIT"
 
   depends_on "mpv"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/G00VIE/Goovie/releases/download/v1.1.2/goovie_1.1.2_darwin_arm64.tar.gz"
-      sha256 "970ede8941a973cbbaf3cea9c0606782a2dffcbcdf01b97a78269dc88fb2056e"
+      url "https://github.com/G00VIE/Goovie/releases/download/v1.1.3/goovie_1.1.3_darwin_arm64.tar.gz"
+      sha256 "f64fac5d2fefa80e84eec0834c6c8a4865645a8d55f5a0da6ad3796877175fec"
     else
-      url "https://github.com/G00VIE/Goovie/releases/download/v1.1.2/goovie_1.1.2_darwin_amd64.tar.gz"
-      sha256 "fb30d77e0b9de6f911baf10096edf734b63f59835facc43a7681c6a98c08199a"
+      url "https://github.com/G00VIE/Goovie/releases/download/v1.1.3/goovie_1.1.3_darwin_amd64.tar.gz"
+      sha256 "f78c19d90acb77d4d6cb65ab8b084f90802a14bfec3aba7bab9061afe500a441"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/G00VIE/Goovie/releases/download/v1.1.2/goovie_1.1.2_linux_arm64.tar.gz"
-      sha256 "447d02850411b9c2dbce6413cc619dde377d2ee026f9afe1eaa4430f13047399"
+      url "https://github.com/G00VIE/Goovie/releases/download/v1.1.3/goovie_1.1.3_linux_arm64.tar.gz"
+      sha256 "c414ef71d8b71313c1f7c507589ff590f299f67c287e50e538e721ba8c8fbe3a"
     else
-      url "https://github.com/G00VIE/Goovie/releases/download/v1.1.2/goovie_1.1.2_linux_amd64.tar.gz"
-      sha256 "89426db6b0da41322e4de38557bf9d693b4460d7ce28f05e92ba4a33e8aa266b"
+      url "https://github.com/G00VIE/Goovie/releases/download/v1.1.3/goovie_1.1.3_linux_amd64.tar.gz"
+      sha256 "dc470b4c6e4e4e8b44a01ae0d462236a95d3109279633e42243e272fe71a6fb1"
     end
   end
 
